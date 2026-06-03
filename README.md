@@ -1,16 +1,28 @@
-## Hi there 👋
+```
+ ██████╗██╗   ██╗███████╗███╗   ██╗██████╗ ██████╗
+██╔════╝╚██╗ ██╔╝██╔════╝████╗  ██║██╔══██╗██╔══██╗
+██║      ╚████╔╝ █████╗  ██╔██╗ ██║██║  ██║██║  ██║
+██║       ╚██╔╝  ██╔══╝  ██║╚██╗██║██║  ██║██║  ██║
+╚██████╗   ██║   ███████╗██║ ╚████║██████╔╝██████╔╝
+ ╚═════╝   ╚═╝   ╚══════╝╚═╝  ╚═══╝╚═════╝ ╚═════╝
+```
 
-<!--
-**zsramahi/zsramahi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Multi-focus developer · 3+ years · UK**
+Systems programming, low-level tooling, security engineering.
 
-Here are some ideas to get you started:
+## My stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```
+C            ████████████████████  Primary
+Python       ████████████████░░░░  Fluent
+Rust         ██████████████░░░░░░  Proficient
+JavaScript   ████████████░░░░░░░░  Proficient
+Go           ████████░░░░░░░░░░░░  Working
+Java         ████████████████░░░░  Fluent
+x86-64 ASM   ████░░░░░░░░░░░░░░░░  Learning
+HTML / CSS   ████████████████░░░░  Fluent
+```
+
+---
+
+**Available for work** &nbsp;·&nbsp; [cyendd.lol](https://cyendd.lol)
