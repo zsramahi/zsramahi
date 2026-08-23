@@ -7,8 +7,8 @@
  ╚═════╝   ╚═╝   ╚══════╝╚═╝  ╚═══╝╚═════╝ ╚═════╝
 ```
 
-**Multi-focus developer · 3+ years · UK**
-Systems programming, low-level tooling, security engineering.
+**Multi-focus developer · 3+ years experience · UK**
+Software, systems, infrastructure & everything in between.
 
 ## My stack
 
@@ -20,7 +20,9 @@ JavaScript   ████████████░░░░░░░░  Profi
 Go           ████████░░░░░░░░░░░░  Working
 Java         ████████████████░░░░  Fluent
 x86-64 ASM   ████░░░░░░░░░░░░░░░░  Learning
+React        █████████████░░░░░░░  Proficient
 HTML / CSS   ████████████████░░░░  Fluent
+Swift        █████████████░░░░░░░  Proficient
 ```
 
 ---
