@@ -26,5 +26,3 @@ Swift        █████████████░░░░░░░  Profi
 ```
 
 ---
-
-**Available for work** &nbsp;·&nbsp; [cyendd.lol](https://cyendd.lol)
