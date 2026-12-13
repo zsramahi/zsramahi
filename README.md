@@ -24,5 +24,3 @@ React        █████████████░░░░░░░  Profi
 HTML / CSS   ████████████████░░░░  Fluent
 Swift        █████████████░░░░░░░  Proficient
 ```
-
----
